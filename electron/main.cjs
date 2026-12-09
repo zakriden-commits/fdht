@@ -8,7 +8,7 @@ function createWindow() {
     minWidth: 960,
     minHeight: 600,
     backgroundColor: '#080a0b',
-    title: 'The Last Ward',
+    title: 'TLW',
     autoHideMenuBar: true,
     webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true }
   });

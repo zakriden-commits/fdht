@@ -12,11 +12,11 @@ if not exist node_modules (
   call npm install
   if errorlevel 1 goto failed
 )
-echo Building The Last Ward Windows installer...
+echo Building the TLW Windows installer...
 call npm run dist:win
 if errorlevel 1 goto failed
 echo.
-echo Finished. Find The-Last-Ward-Setup-1.0.0.exe in the release folder.
+echo Finished. Find TLW-Setup-1.0.0.exe in the release folder.
 pause
 exit /b 0
 :failed

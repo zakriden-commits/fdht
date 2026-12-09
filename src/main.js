@@ -21,13 +21,13 @@ root.appendChild(renderer.domElement);
 const ui = document.createElement('div');
 ui.className = 'interface';
 ui.innerHTML = `
-  <div class="topline"><div class="brand"><span class="sigil">✳</span><span>САНАТОРИЙ <b>«СЕВЕР»</b></span></div><div class="status"><span class="live-dot"></span> НОЧНАЯ СМЕНА&nbsp; / &nbsp;03:17</div></div>
+  <div class="topline"><div class="brand"><span class="sigil">✳</span><span><b>TLW</b>&nbsp; / &nbsp; THE LAST WARD</span></div><div class="status"><span class="live-dot"></span> НОЧНАЯ СМЕНА&nbsp; / &nbsp;03:17</div></div>
   <div class="objective"><span class="eyebrow">ЗАДАНИЕ</span><div id="goal">Найди предохранители <b>0 / 3</b></div><div class="objective-line"><i></i></div></div>
   <div class="crosshair"><i></i><b></b></div>
   <div class="hint" id="hint"></div>
   <div class="bottomline"><div class="controls">W A S D <span>— ДВИЖЕНИЕ</span>&nbsp;&nbsp; E <span>— ВЗЯТЬ</span>&nbsp;&nbsp; SHIFT <span>— БЕГ</span></div><div class="battery"><span>ФОНАРЬ</span><div class="battery-shell"><i id="batteryFill"></i></div><b id="batteryPct">100%</b></div></div>
   <div class="vignette"></div><div class="grain"></div><div class="flash" id="flash"></div>
-  <section class="screen" id="screen"><div class="screen-card"><div class="screen-mark">✳</div><div class="screen-kicker">АРХИВ № 09 — 14.11.1998</div><h1 id="screenTitle">ПОСЛЕДНЯЯ<br><em>СМЕНА</em></h1><p id="screenText">Электричество отключилось. Аварийный выход заперт.<br>Три предохранителя должны быть где-то в корпусе.</p><button id="startButton">ВОЙТИ В КОРПУС <span>→</span></button><div class="screen-foot">ОДИН ВЫХОД&nbsp;&nbsp;·&nbsp;&nbsp;НИКОГО НЕ ОСТАЛОСЬ</div></div></section>
+  <section class="screen" id="screen"><div class="screen-card lobby-card"><div class="screen-mark">✳</div><div class="screen-kicker">ЛОББИ&nbsp; / &nbsp;АРХИВ № 09 — 14.11.1998</div><h1 id="screenTitle">T<span class="title-mark">L</span>W</h1><p id="screenText">Ты заперт в заброшенном корпусе санатория «Север».<br>Восстанови питание и найди выход.</p><div class="rules"><div><b>ЦЕЛЬ</b><span>Найди 3 предохранителя и открой аварийный выход.</span></div><div><b>УПРАВЛЕНИЕ</b><span>WASD — движение · мышь — осмотр · E — действие · Shift — бег.</span></div><div><b>ВЫЖИВАНИЕ</b><span>Избегай существа. Следи за зарядом фонаря — в темноте оно ближе.</span></div></div><button id="startButton">НАЧАТЬ ИГРУ <span>→</span></button><div class="screen-foot">ОДИН ВЫХОД&nbsp;&nbsp;·&nbsp;&nbsp;НИКОГО НЕ ОСТАЛОСЬ</div></div></section>
   <div class="toast" id="toast"></div>`;
 root.appendChild(ui);
 

@@ -1,8 +1,8 @@
 {
-  "name": "the-last-ward",
+  "name": "tlw-horror",
   "version": "1.0.0",
   "private": true,
-  "description": "A first-person atmospheric 3D horror game prototype",
+  "description": "TLW — a first-person atmospheric 3D horror game", 
   "engines": { "node": ">=20.19.0" },
   "type": "module",
   "main": "electron/main.cjs",
@@ -24,11 +24,11 @@
     "vite": "^7.1.7"
   },
   "build": {
-    "appId": "com.fdht.lastward",
-    "productName": "The Last Ward",
+    "appId": "com.fdht.tlw",
+    "productName": "TLW",
     "directories": { "output": "release" },
     "files": ["dist/**/*", "electron/**/*", "package.json"],
-    "win": { "target": ["nsis"], "artifactName": "The-Last-Ward-Setup-${version}.${ext}" },
+    "win": { "target": ["nsis"], "artifactName": "TLW-Setup-${version}.${ext}" },
     "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true },
     "linux": { "target": ["AppImage"], "category": "Game" }
   }
