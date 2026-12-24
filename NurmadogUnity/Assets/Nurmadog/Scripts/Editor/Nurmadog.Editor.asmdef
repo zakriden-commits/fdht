@@ -1,7 +1,11 @@
 {
-    "name": "Assembly-CSharp-Editor",
-    "references": [],
-    "includePlatforms": ["Editor"],
+    "name": "Nurmadog.Editor",
+    "references": [
+        "Assembly-CSharp"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": false,
