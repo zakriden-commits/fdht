@@ -225,7 +225,7 @@ public class ArenaBuilder : MonoBehaviour
         var mf = go.AddComponent<MeshFilter>();
         mf.sharedMesh = mesh;
         var mr = go.AddComponent<MeshRenderer>();
-        var mat = new Material(Shader.Find("Unlit"));
+        var mat = new Material(Shader.Find("Unlit/Transparent") ?? Shader.Find("Sprites/Default") ?? Shader.Find("Standard"));
         mat.color = new Color(1f, 0.95f, 0.85f, opacity);
         mat.SetInt("_SrcBlend", (int)UnityEngine.Rendering.BlendMode.SrcAlpha);
         mat.SetInt("_DstBlend", (int)UnityEngine.Rendering.BlendMode.OneMinusSrcAlpha);
@@ -372,7 +372,7 @@ public class ArenaBuilder : MonoBehaviour
         // heart monitor on wall
         Box(g.transform, "MonitorBody", new Vector3(1.5f, 1.9f, 4.32f), new Vector3(0.85f, 0.55f, 0.12f), Mat(new Color(0.16f, 0.17f, 0.18f), 0.5f));
         var ecgTex = Resources.Load<Texture2D>("Textures/ecg");
-        EcgMaterial = new Material(Shader.Find("Unlit"));
+        EcgMaterial = new Material(Shader.Find("Unlit/Texture") ?? Shader.Find("Sprites/Default") ?? Shader.Find("Standard"));
         EcgMaterial.mainTexture = ecgTex;
         EcgMaterial.color = Color.white;
         Plane(g.transform, "ECGScreen", new Vector3(1.5f, 1.9f, 4.24f), new Vector2(0.72f, 0.42f), EcgMaterial, new Vector3(-90, 0, 0));
