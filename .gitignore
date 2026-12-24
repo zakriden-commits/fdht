@@ -14,3 +14,4 @@ UserSettings/
 Tools/preview/
 Assets/**/*.meta
 !Assets/Scripts/Core/Bootstrap.cs.meta
+!Assets/Scenes/Main.unity.meta
