@@ -68,8 +68,7 @@ namespace Nurmadog
             if (index < 0) index += previews.Count;
             for (int k = 0; k < previews.Count; k++) previews[k].gameObject.SetActive(k == index);
             var f = previews[index];
-            f.transform.rotation = Quaternion.LookRotation(
-                (portraitCamera != null ? portraitCamera.transform.position : new Vector3(0f, 1.6f, 6f)) - f.transform.position);
+            FaceCamera(f);
             phase = 1;
             phaseTimer = Random.Range(0.4f, 0.9f);
             f.Play(Config.A_IdleNormal, 0.2f);
@@ -78,6 +77,17 @@ namespace Nurmadog
         }
 
         private void Move(int d) => Select(index + d);
+
+        private void FaceCamera(Fighter f)
+        {
+            if (f == null) return;
+            Vector3 target = portraitCamera != null
+                ? portraitCamera.transform.position
+                : new Vector3(0f, 1.6f, 6f);
+            Vector3 d = target - f.transform.position;
+            if (d.sqrMagnitude > 0.0001f)
+                f.transform.rotation = Quaternion.LookRotation(d.normalized, Vector3.up);
+        }
 
         private void Confirm()
         {
@@ -103,7 +113,7 @@ namespace Nurmadog
 
             if (phase == 1)
             {
-                f.FaceTowards(portraitCamera != null ? portraitCamera.transform.position : Vector3.forward);
+                FaceCamera(f);
                 f.Play(phase % 2 == 1 ? Config.U_PunchRightStraight : Config.U_PunchLeftHook, 0.12f);
                 phase = 2;
                 phaseTimer = f.ClipLength(Config.U_PunchRightStraight) + Random.Range(0.3f, 0.8f);
