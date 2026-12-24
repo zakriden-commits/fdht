@@ -1,0 +1,15 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Bb]uild/
+[Bb]uilds/
+Captures/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.unityproj
+*.booproj
