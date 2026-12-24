@@ -115,7 +115,6 @@ namespace Nurmadog
                 strip.transform.localPosition = new Vector3((i - 1.5f) * 2.4f, 6.05f, 0f);
                 var m = new Material(Shader.Find("Standard"));
                 m.color = new Color(1f, 0.97f, 0.9f);
-                m.SetFloat("_EmissionColor", 1f);
                 m.EnableKeyword("_EMISSION");
                 m.SetColor("_EmissionColor", new Color(1f, 0.95f, 0.85f));
                 strip.GetComponent<Renderer>().material = m;

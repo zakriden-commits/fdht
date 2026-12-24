@@ -173,6 +173,10 @@ namespace Nurmadog.EditorTools
             fmGo.transform.SetParent(root.transform, false);
             fmGo.AddComponent<Nurmadog.FightManager>();
             ConfigureFightManager(fmGo, 1.4f);
+            var fm = fmGo.GetComponent<Nurmadog.FightManager>();
+            fm.IsStoryMode = true;
+            fm.roundCount = 1;
+            fm.roundTime = 999f;
             AddAudioManager(root);
         }
 
