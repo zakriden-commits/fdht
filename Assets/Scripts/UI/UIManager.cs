@@ -73,6 +73,7 @@ public class UIManager : MonoBehaviour
         _font = Resources.Load<Font>("Fonts/DejaVuSans");
         _fontBold = Resources.Load<Font>("Fonts/DejaVuSans-Bold");
         if (_font == null) _font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        if (_font == null) _font = Resources.GetBuiltinResource<Font>("Arial.ttf");
         if (_fontBold == null) _fontBold = _font;
         _rounded = MakeRoundedSprite();
         _circle = MakeCircleSprite();
@@ -593,7 +594,6 @@ public class UIManager : MonoBehaviour
             StorySkipPressed?.Invoke();
         });
         skipGo.SetActive(false);
-        _storySkipBtn = _storySkipBtn; // keep ref
         skipGo.name = "StorySkip";
         _storySkipGo = skipGo;
 

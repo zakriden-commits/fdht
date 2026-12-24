@@ -53,7 +53,6 @@ public class FighterBrain : MonoBehaviour
     private float _lungeVel;
     private float _gaspTimer = 3f;
     private bool _gettingUpStarted;
-    private bool _wasBlockingPose;
     private Vector3 _fightPos;
     private float _yaw;
 
@@ -205,7 +204,6 @@ public class FighterBrain : MonoBehaviour
         {
             // small reaction, stay in block
             Char.Pose.Play("block", 0.05f);
-            _wasBlockingPose = true;
             return;
         }
         State = FighterState.Stun;
@@ -368,7 +366,6 @@ public class FighterBrain : MonoBehaviour
                     {
                         State = FighterState.Blocking;
                         Char.Pose.Play("block", 0.08f);
-                        _wasBlockingPose = true;
                     }
                 }
                 else if (State == FighterState.Blocking)

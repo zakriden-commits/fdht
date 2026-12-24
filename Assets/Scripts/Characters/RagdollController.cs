@@ -122,7 +122,7 @@ public class RagdollController : MonoBehaviour
             var joint = bone.gameObject.AddComponent<CharacterJoint>();
             joint.anchor = Vector3.zero;
             joint.autoConfigureConnectedAnchor = false;
-            joint.connectedAnchor = prb.worldToLocalMatrix.MultiplyPoint(bone.position);
+            joint.connectedAnchor = parent.worldToLocalMatrix.MultiplyPoint(bone.position);
             joint.connectedBody = prb;
             joint.axis = Vector3.right;
             joint.swingAxis = Vector3.up;

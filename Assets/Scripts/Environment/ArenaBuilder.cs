@@ -57,7 +57,7 @@ public class ArenaBuilder : MonoBehaviour
         var r = go.GetComponent<Renderer>();
         if (mat != null) r.sharedMaterial = mat;
         r.shadowCastingMode = shadow ? UnityEngine.Rendering.ShadowCastingMode.On : UnityEngine.Rendering.ShadowCastingMode.Off;
-        r.receiveShadow = true;
+        r.receiveShadows = true;
         return go;
     }
 
@@ -72,7 +72,7 @@ public class ArenaBuilder : MonoBehaviour
         var r = go.GetComponent<Renderer>();
         if (mat != null) r.sharedMaterial = mat;
         r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.On;
-        r.receiveShadow = true;
+        r.receiveShadows = true;
         return go;
     }
 
@@ -87,7 +87,7 @@ public class ArenaBuilder : MonoBehaviour
         var r = go.GetComponent<Renderer>();
         if (mat != null) r.sharedMaterial = mat;
         r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
-        r.receiveShadow = true;
+        r.receiveShadows = true;
         return go;
     }
 
@@ -105,7 +105,7 @@ public class ArenaBuilder : MonoBehaviour
 
     private void BuildRing()
     {
-        var g = ArenaGroup;
+        var g = ArenaGroup.transform;
         // office floor
         Material floorMat = TexMat("office_floor", 0.35f, new Color(0.75f, 0.72f, 0.68f));
         Plane(g, "OfficeFloor", new Vector3(0, 0, 1), new Vector2(26, 18), floorMat);
@@ -120,7 +120,7 @@ public class ArenaBuilder : MonoBehaviour
         Plane(g, "ApronLeft", new Vector3(-3.72f, 0.3f, 0), new Vector2(5.4f, 0.52f), apron, new Vector3(-90, -90, 0));
         Plane(g, "ApronRight", new Vector3(3.72f, 0.3f, 0), new Vector2(5.4f, 0.52f), apron, new Vector3(-90, 90, 0));
         var canvas = Plane(g, "Canvas", new Vector3(0, PlatformTopY + 0.002f, 0), new Vector2(7.4f, 5.4f), TexMat("ring_canvas", 0.85f));
-        canvas.GetComponent<Renderer>().receiveShadow = true;
+        canvas.GetComponent<Renderer>().receiveShadows = true;
 
         // posts + corner pads
         var postMat = Mat(new Color(0.45f, 0.46f, 0.5f), 0.75f);
@@ -176,12 +176,11 @@ public class ArenaBuilder : MonoBehaviour
             spot.transform.rotation = Quaternion.Euler(90, 0, 0);
             var lt = spot.AddComponent<Light>();
             lt.type = LightType.Spot;
-            lt.angle = 42f;
+            lt.spotAngle = 42f;
             lt.range = 12f;
             lt.intensity = lx == 0f ? 2.6f : 1.7f;
             lt.color = new Color(1f, 0.96f, 0.88f);
             lt.shadows = LightShadows.Soft;
-            lt.shadowResolution = LightShadowResolution.Medium;
             lt.shadowBias = 0.05f;
         }
         // volumetric-ish light cones (additive custom cone meshes)
@@ -196,7 +195,7 @@ public class ArenaBuilder : MonoBehaviour
         fill.transform.rotation = Quaternion.Euler(80, 0, 0);
         var fl = fill.AddComponent<Light>();
         fl.type = LightType.Spot;
-        fl.angle = 55f; fl.range = 16f; fl.intensity = 0.55f;
+        fl.spotAngle = 55f; fl.range = 16f; fl.intensity = 0.55f;
         fl.color = new Color(0.85f, 0.9f, 1f);
     }
 
@@ -233,12 +232,12 @@ public class ArenaBuilder : MonoBehaviour
         mat.SetInt("_Cull", (int)UnityEngine.Rendering.CullMode.Off);
         mr.sharedMaterial = mat;
         mr.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
-        mr.receiveShadow = false;
+        mr.receiveShadows = false;
     }
 
     private void BuildOffice()
     {
-        var g = ArenaGroup;
+        var g = ArenaGroup.transform;
         // back wall with windows/blinds
         Plane(g, "BackWall", new Vector3(0, 2.6f, 7.6f), new Vector2(24, 5.2f), TexMat("office_wall", 0.7f), new Vector3(-90, 0, 0));
         // side walls (plain, dim)
@@ -391,7 +390,7 @@ public class ArenaBuilder : MonoBehaviour
         dl.transform.rotation = Quaternion.Euler(55, 180, 0);
         var dlc = dl.AddComponent<Light>();
         dlc.type = LightType.Spot;
-        dlc.angle = 50f; dlc.range = 10f; dlc.intensity = 0.9f;
+        dlc.spotAngle = 50f; dlc.range = 10f; dlc.intensity = 0.9f;
         dlc.color = new Color(0.85f, 0.92f, 1f);
     }
 

@@ -79,7 +79,7 @@ public class CharacterInstance : MonoBehaviour
         Renderer.rootBone = tb[0];
         Renderer.updateWhenOffscreen = true;
         Renderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.On;
-        Renderer.receiveShadow = true;
+        Renderer.receiveShadows = true;
 
         _material = new Material(Shader.Find("Standard"));
         _material.SetFloat("_Glossiness", 0.32f);

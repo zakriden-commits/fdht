@@ -148,7 +148,7 @@ public class Bootstrap : MonoBehaviour
             spotGo.transform.LookAt(new Vector3(xs[i], -28.55f, 0));
             var lt = spotGo.AddComponent<Light>();
             lt.type = LightType.Spot;
-            lt.angle = 38f; lt.range = 9f; lt.intensity = 2.6f;
+            lt.spotAngle = 38f; lt.range = 9f; lt.intensity = 2.6f;
             lt.color = new Color(1f, 0.94f, 0.86f);
         }
         for (int i = 0; i < 3; i++)
