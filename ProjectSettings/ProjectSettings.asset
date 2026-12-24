@@ -1,0 +1,97 @@
+%YAML 1.3
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &Perfect01
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 23
+  productGUID: 3f8a1c9e4b2d4a7f8c1e5b6d7a8f9e01
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultCompanyName: NurmadogStudio
+  companyName: NurmadogStudio
+  productName: Nurmadog
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  hangResolution: 0
+  usePlayerLog: 1
+  useAndroidAppMessages: 0
+  logoPath: {fileID: 0}
+  splashScreenBackgroundColor: {r: 0.05, g: 0.05, b: 0.08, a: 1}
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  defaultScreenWidthWeb: 1280
+  defaultScreenHeightWeb: 720
+  resizableWindow: 1
+  preserveAspectRatio: 1
+  fullscreenMode: 1
+  runInBackground: 0
+  stripEngineCode: 1
+  iPhoneStrippingLevel: 0
+  iPhoneScriptCallOptimization: 0
+  ForceInternetPermission: 0
+  ForceSDCardPermission: 0
+  CreateWallpaper: 0
+  suppressCommonFailureMessages: 1
+  useHDRDisplay: 0
+  m_ActiveColorSpace: 1
+  useOSCache: 0
+  applicationIdentifier:
+    Standalone: com.NurmadogStudio.Nurmadog
+  bundleVersion: 1.0
+  stripUnusedMeshComponents: 0
+  stripUnusedGameComponentData: 0
+  activeInputHandler: 0
+  windowsGamepadBackendHint: 0
+  allowFullscreenSwitch: 1
+  icon: {fileID: 0}
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SpriteAtlasSettings: {}
+  useCustomMainManifest: 0
+  useCustomLauncherManifest: 0
+  useCustomGradlePropertiesTemplate: 0
+  useCustomGradleSettingsTemplate: 0
+  useCustomProguardFile: 0
+  useSizeApproximationUltimate: 0
+  useLegacyProbeCacheUserData: 0
+  allowUnsafeCode: 0
+  disableDepthTextureLayoutCopy: 0
+  m_StereoRenderingPathDesktop: 0
+  m_StereoRenderingPathMobile: 0
+  additionalCompilerArguments: {}
+  platformArchitecture: {}
+  scriptingBackend:
+    Standalone: 1
+  il2cppCodeGeneration:
+    Android: 1
+    iPhone: 1
+  managedStrippingLevel:
+    EmbeddedLinux: 1
+    GameCoreScarlett: 1
+    GameCoreXboxOne: 1
+    NintendoSwitch: 1
+    PS4: 1
+    PS5: 1
+    Stadia: 1
+    Standalone: 1
+    WebGL: 1
+    WinGameCore: 1
+    XboxOne: 1
+    iPhone: 1
+    tvOS: 1
+  incrementalIl2cppBuild: {}
+  m_BuildTargetFiles: []
+  m_BuildTargetIcons: []
+  m_BuildTargetPlatformIcons: []
+  m_BuildTargetBatching: []
+  m_BuildTargetShaderSettings: []
+  m_BuildTargetGraphicsAPIs: []
+  m_BuildTargetVRSettings: []
+  m_BuildTargetGroupLightmapEncodingParameters: []
+  m_BuildTargetGroupLightmapSettings: []
+  m_GraphicsJobs: {}
+  m_CameraUseOcclusionCulling: 1
+  m_BuildTargetFreeformCameraSettings: []
+  cloneFromVersion: 2022.3.62f2
+  m_AutoLinkGL: 0

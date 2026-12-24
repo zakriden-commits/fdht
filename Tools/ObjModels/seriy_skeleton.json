@@ -1,0 +1,175 @@
+{
+ "bones": [
+  {
+   "name": "root",
+   "parent": -1,
+   "pos": [
+    0.0,
+    1.02,
+    0.0
+   ]
+  },
+  {
+   "name": "spine",
+   "parent": 0,
+   "pos": [
+    0.0,
+    1.16,
+    0.0
+   ]
+  },
+  {
+   "name": "chest",
+   "parent": 1,
+   "pos": [
+    0.0,
+    1.34,
+    0.0
+   ]
+  },
+  {
+   "name": "neck",
+   "parent": 2,
+   "pos": [
+    0.0,
+    1.5,
+    0.0
+   ]
+  },
+  {
+   "name": "head",
+   "parent": 3,
+   "pos": [
+    0.0,
+    1.6,
+    0.0
+   ]
+  },
+  {
+   "name": "shoulderL",
+   "parent": 2,
+   "pos": [
+    -0.2,
+    1.45,
+    0.0
+   ]
+  },
+  {
+   "name": "elbowL",
+   "parent": 5,
+   "pos": [
+    -0.29,
+    1.22,
+    0.03
+   ]
+  },
+  {
+   "name": "wristL",
+   "parent": 6,
+   "pos": [
+    -0.25,
+    1.04,
+    0.11
+   ]
+  },
+  {
+   "name": "shoulderR",
+   "parent": 2,
+   "pos": [
+    0.2,
+    1.45,
+    0.0
+   ]
+  },
+  {
+   "name": "elbowR",
+   "parent": 8,
+   "pos": [
+    0.29,
+    1.22,
+    0.03
+   ]
+  },
+  {
+   "name": "wristR",
+   "parent": 9,
+   "pos": [
+    0.25,
+    1.04,
+    0.11
+   ]
+  },
+  {
+   "name": "hipL",
+   "parent": 0,
+   "pos": [
+    -0.11,
+    0.98,
+    0.0
+   ]
+  },
+  {
+   "name": "kneeL",
+   "parent": 11,
+   "pos": [
+    -0.13,
+    0.53,
+    0.01
+   ]
+  },
+  {
+   "name": "ankleL",
+   "parent": 12,
+   "pos": [
+    -0.13,
+    0.09,
+    0.02
+   ]
+  },
+  {
+   "name": "toeL",
+   "parent": 13,
+   "pos": [
+    -0.13,
+    0.07,
+    0.17
+   ]
+  },
+  {
+   "name": "hipR",
+   "parent": 0,
+   "pos": [
+    0.11,
+    0.98,
+    0.0
+   ]
+  },
+  {
+   "name": "kneeR",
+   "parent": 15,
+   "pos": [
+    0.13,
+    0.53,
+    0.01
+   ]
+  },
+  {
+   "name": "ankleR",
+   "parent": 16,
+   "pos": [
+    0.13,
+    0.09,
+    0.02
+   ]
+  },
+  {
+   "name": "toeR",
+   "parent": 17,
+   "pos": [
+    0.13,
+    0.07,
+    0.17
+   ]
+  }
+ ]
+}
