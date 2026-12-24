@@ -17,7 +17,7 @@ CLIPS = [
  ("getup_quick","standing-land-to-standing-idle",0),("ko","falling",0),
  ("celebrate_flip","front-flip",0),("sit_idle","kneeling-idle",0),
  ("u_punch_left_straight","standing-melee-punch",0),("u_punch_right_straight","standing-melee-punch",1),
- ("u_punch_left_hook","outward-slash",0),("u_punch_right_hook","outward-slash",1),
+ ("u_punch_left_hook","outward-slash",1),("u_punch_right_hook","outward-slash",0),
  ("u_punch_left_uppercut","uppercut_pistol",1),("u_punch_right_uppercut","uppercut_pistol",0),
  ("referee_idle","standing-idle-01",0),
 ]
@@ -62,15 +62,15 @@ for state, srcname, mirror in CLIPS:
         if bone not in Q_OUR or len(comps) != 4: continue
         Qsrc_rest = (src.matrix_world @ src.data.bones[bone].matrix_local).to_quaternion()
         K = Q_OUR[bone].inverted() @ Qsrc_rest
-        N = Qsrc_rest.inverted().to_matrix() @ MIRROR @ Qsrc_rest.to_matrix()
+        # mirror in OUR rest frame (anatomical left/right), applied after retargeting
+        N_our = Q_OUR[bone].inverted().to_matrix() @ MIRROR @ Q_OUR[bone].to_matrix()
         times = sorted({round(kp.co.x,4) for ai in range(4) for kp in comps[ai].keyframe_points})
         if not times: continue
         vals = {ai: [] for ai in range(4)}
         for t in times:
             q = Quaternion((comps[0].evaluate(t), comps[1].evaluate(t), comps[2].evaluate(t), comps[3].evaluate(t)))
-            Bm = q.to_matrix()
-            Bp = N @ Bm @ N if mirror else Bm
-            qn = K @ Bp.to_quaternion()
+            qret = K @ q.to_matrix().to_quaternion()
+            qn = (N_our @ qret.to_matrix() @ N_our).to_quaternion() if mirror else qret
             for ai in range(4): vals[ai].append(qn[ai])
         for ai in range(4):
             fc = comps[ai]; fc.keyframe_points.clear()
